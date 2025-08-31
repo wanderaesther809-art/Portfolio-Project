@@ -1,0 +1,54 @@
+#contact {
+  margin: 40px;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px;
+}
+ul.projects li img {
+  width: 180px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 5px;
+  margin-bottom: 5px;
+}
+
+h1 {
+  color: blueviolet;
+}
+h2 {
+  color: rgb(70, 43, 226);
+}
+
+h3 {
+  color: blueviolet;
+}
+
+ul.projects li {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  background-color: #fff;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  padding: 10px;
+}
+.project-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.language-used {
+  list-style-type: square;
+  margin: 5px 0 10px 0;
+  padding-left: 20px;
+}
+.language-used li {
+  margin-bottom: 3px;
+  display: inline-block;
+  background-color: brown;
+  padding: 3px 8px;
+  border-radius: 5px;
+}
